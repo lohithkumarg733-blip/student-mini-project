@@ -1,6 +1,7 @@
 student mini project
 ---Team Member---
-1.Charan Kumar NP - Tester and Documentation Manager
+1.Lohith kumar g
+2.Charan Kumar NP - Tester and Documentation Manager
 --Title: [Auth] Login screen crashes when submitting empty password
 -Severity / Priority: P1 (High)
 -Environment: Android 15 (Pixel emulator), Chrome/WebView, commit a3f91c2
