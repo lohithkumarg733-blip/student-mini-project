@@ -1,1 +1,16 @@
 student mini project
+---Team Member---
+1.Charan Kumar NP - Tester and Documentation Manager
+--Title: [Auth] Login screen crashes when submitting empty password
+-Severity / Priority: P1 (High)
+-Environment: Android 15 (Pixel emulator), Chrome/WebView, commit a3f91c2
+--Preconditions:
+-User is on the /login screen and logged out.
+--Steps to Reproduce:
+-Enter a valid registered email (student1@example.com)
+-Leave the password field blank.
+-Tap Sign In.
+--Expected Result:
+-Form validation blocks submission and displays "Password is required" inline.
+--Actual Result:
+-App shows a blank white screen (TypeError: Cannot read properties of undefined (reading 'trim') in console).
